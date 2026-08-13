@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { Loginpage } from './Projectlogin.spec';
+import { Loginpage } from './Projectlogin';
 import data from "./Inputdate.json";
 
 test('execution file',async({page}) =>{
