@@ -10,6 +10,6 @@ test('execution file',async({page}) =>{
         data.username,
         data.password
     );
-    await page.waitForTimeout(5000);
+    await page.waitForTimeout(6000);
 
 });
