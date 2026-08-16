@@ -1,4 +1,8 @@
 {
     "username" : "standard_user",
-    "password" :  "secret_sauce"
+    "password" :  "secret_sauce",
+    "firstname": "Prathyusha",
+    "lastname": "Automation",
+    "zipcode": "500001"
+
 }
